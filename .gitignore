@@ -1,0 +1,13 @@
+# third-party runtime: shipped in the release zip, not in the repository
+runtime/
+
+# temporary working folder of a running app
+_session/
+_session*/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# built release archives
+*.zip
