@@ -1,0 +1,61 @@
+THIRD-PARTY SOFTWARE IN FACETWRIGHT
+==================================
+
+Facetwright's own code (the "app" folder and "Facetwright.cmd") is MIT
+licensed - see LICENSE. The "runtime" folder is a portable Python and CAD
+runtime made of the unmodified third-party components below. Each stays
+under its own licence and belongs to its authors. They are only used
+(loaded as separate, replaceable libraries), not changed.
+
+LGPL components (FreeCAD, Open CASCADE, Qt, PySide6, LibRaw): you may
+replace these libraries with your own compatible builds - they are plain
+files in the "runtime" folder. Their source code is available from the
+project pages below. The full licence texts are published at:
+  LGPL 2.1  https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
+  LGPL 3.0  https://www.gnu.org/licenses/lgpl-3.0.txt
+  GPL 3.0   https://www.gnu.org/licenses/gpl-3.0.txt  (LGPL 3.0 builds on it)
+  Apache 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+
+Component                 Version   Licence (SPDX)                  Project / source
+------------------------  --------  ------------------------------  ------------------------------------------
+FreeCAD (geometry core)   1.1.3     LGPL-2.0-or-later               https://www.freecad.org  https://github.com/FreeCAD/FreeCAD
+Open CASCADE Technology   7.8.1     LGPL-2.1-only WITH OCCT-exception-1.0
+                                                                    https://dev.opencascade.org  https://github.com/Open-Cascade-SAS/OCCT
+Qt                        6.8.3     LGPL-3.0-only                   https://www.qt.io  https://code.qt.io
+Qt for Python (PySide6,   6.8.3     LGPL-3.0-only                   https://wiki.qt.io/Qt_for_Python
+  shiboken6)
+Python                    3.11.14   PSF-2.0                         https://www.python.org
+NumPy                     1.26.4    BSD-3-Clause                    https://numpy.org
+OpenBLAS / BLAS / LAPACK  -         BSD-3-Clause                    https://www.openblas.net  https://netlib.org/lapack
+Xerces-C++                3.3.0     Apache-2.0                      https://xerces.apache.org
+OpenSSL (libcrypto)       3.6.0     Apache-2.0                      https://www.openssl.org
+ICU                       75.1      Unicode-3.0                     https://icu.unicode.org
+Boost (program_options)   -         BSL-1.0                         https://www.boost.org
+libdeflate                -         MIT                             https://github.com/ebiggers/libdeflate
+double-conversion         -         BSD-3-Clause                    https://github.com/google/double-conversion
+libffi                    -         MIT                             https://sourceware.org/libffi
+FreeImage                 -         FreeImage (FIPL 1.0) or GPL     https://freeimage.sourceforge.io
+FreeType                  -         FTL or GPL-2.0                  https://freetype.org
+OpenEXR, Imath            -         BSD-3-Clause                    https://openexr.com
+libjpeg-turbo             -         IJG AND BSD-3-Clause AND Zlib   https://libjpeg-turbo.org
+Little CMS (lcms2)        -         MIT                             https://www.littlecms.com
+LERC                      -         Apache-2.0                      https://github.com/Esri/lerc
+bzip2                     -         bzip2-1.0.6                     https://sourceware.org/bzip2
+XZ Utils (liblzma)        -         0BSD                            https://tukaani.org/xz
+libpng                    -         libpng-2.0                      http://www.libpng.org
+libwebp, sharpyuv         -         BSD-3-Clause                    https://chromium.googlesource.com/webm/libwebp
+OpenJPEG                  -         BSD-2-Clause                    https://www.openjpeg.org
+PCRE2                     -         BSD-3-Clause WITH PCRE2-exception
+                                                                    https://github.com/PCRE2Project/pcre2
+LibRaw                    -         LGPL-2.1-only or CDDL-1.0       https://www.libraw.org
+LibTIFF                   -         libtiff                         https://libtiff.gitlab.io/libtiff
+yaml-cpp                  -         MIT                             https://github.com/jbeder/yaml-cpp
+zlib                      1.3.2     Zlib                            https://zlib.net
+Zstandard                 -         BSD-3-Clause or GPL-2.0         https://facebook.github.io/zstd
+Microsoft Visual C++      -         redistributable under the       https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files
+  runtime (vcruntime,               Visual Studio licence terms
+  msvcp, vcomp, ucrt)
+osifont, Y14.5 fonts      -         see the .license files next to the fonts (runtime\data)
+
+Copyright notices are those of the respective authors, as shown in each
+project and in the files' own version information.
