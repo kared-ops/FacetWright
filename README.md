@@ -3,6 +3,8 @@
 Portable, fully offline Windows app that turns meshes into CAD-ready solids
 and adds printable surface textures.
 
+**On Printables:** https://www.printables.com/app/97WpMRA
+
 ## Features
 - **Mesh to STEP**: STL, OBJ and OpenSCAD (.csg) become solid STEP bodies.
   Gaps, flipped normals and self-crossings are repaired, and a CAD kernel
